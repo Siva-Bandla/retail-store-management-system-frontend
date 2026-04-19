@@ -1,0 +1,52 @@
+.offline-fallback {
+  min-height: calc(100vh - 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.offline-card {
+  max-width: 440px;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.08);
+  border-radius: 22px;
+  padding: 36px 28px;
+  text-align: center;
+}
+
+.offline-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.offline-card h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  margin-bottom: 12px;
+}
+
+.offline-card p {
+  margin: 0;
+  margin-bottom: 22px;
+  color: var(--text-muted, #6b7280);
+  line-height: 1.6;
+}
+
+.offline-card button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--primary-blue, #007bff);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.offline-card button:hover {
+  transform: translateY(-1px);
+  background: #0056d6;
+}

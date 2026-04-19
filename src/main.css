@@ -1,0 +1,11 @@
+body {
+  font-family: var(--sans);
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1, h2 {
+  color: var(--text-h);
+}
